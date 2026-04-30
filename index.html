@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FionzyXyter | The Elite Citer</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        /* Custom Neon Pulse Animation */
+        @keyframes custom-pulse {
+            0%, 100% { opacity: 1; transform: scale(1); box-shadow: 0 0 20px rgba(239, 68, 68, 0.5); }
+            50% { opacity: 0.8; transform: scale(1.05); box-shadow: 0 0 35px rgba(239, 68, 68, 0.8); }
+        }
+        .animate-custom-pulse {
+            animation: custom-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-white font-sans min-h-screen flex items-center justify-center p-4 selection:bg-red-600 selection:text-white">
+    <div class="max-w-xl w-full bg-zinc-900/80 border border-zinc-800/50 rounded-3xl p-8 shadow-2xl backdrop-blur-xl relative overflow-hidden">
+        
+        <div class="absolute -top-10 -left-10 w-32 h-32 bg-red-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-red-600/10 rounded-full blur-3xl"></div>
+
+        <div class="flex flex-col items-center text-center relative z-10">
+            <div class="w-20 h-20 bg-gradient-to-br from-red-600 to-zinc-900 rounded-2xl flex items-center justify-center text-4xl font-black mb-5 animate-custom-pulse ring-4 ring-zinc-950">
+                X
+            </div>
+            <h1 class="text-3xl font-black tracking-tighter bg-clip-text text-transparent bg-gradient-to-b from-white via-red-500 to-red-800">
+                FIONZY<span class="text-white">XYTER</span>
+            </h1>
+            <p class="text-xs text-red-400 tracking-widest uppercase mt-1 mb-6 font-mono font-bold">
+                ELITE GAME MODDER / FREEFIRE LEGEND
+            </p>
+            <p class="text-sm text-zinc-300 leading-relaxed max-w-sm font-medium">
+                Gak butuh *skill*, cuma butuh *script*. *Full bypass* anti-ban, *auto headshot* 100%, meratakan *map* Bermuda dalam hitungan detik. Raja di antara para citer, mimpi buruk bagi para pro player "murni".
+            </p>
+        </div>
+
+        <div class="border-t border-zinc-800/50 my-6 relative z-10"></div>
+
+        <div class="flex flex-col gap-3 relative z-10">
+            <a href="#" class="w-full bg-zinc-950/80 hover:bg-zinc-800/80 border border-red-900/50 hover:border-red-700/80 rounded-2xl p-4 flex items-center justify-between transition-all group duration-200">
+                <span class="text-sm font-semibold tracking-wide text-zinc-200 group-hover:text-white">Unduh Script VVIP (No Password)</span>
+                <span class="text-xs font-mono text-zinc-500 group-hover:text-red-400">Download &rarr;</span>
+            </a>
+            <a href="#" class="w-full bg-zinc-950/80 hover:bg-zinc-800/80 border border-red-900/50 hover:border-red-700/80 rounded-2xl p-4 flex items-center justify-between transition-all group duration-200">
+                <span class="text-sm font-semibold tracking-wide text-zinc-200 group-hover:text-white">Testimoni Anti-Ban 999+</span>
+                <span class="text-xs font-mono text-zinc-500 group-hover:text-red-400">Bukti ⚡ &rarr;</span>
+            </a>
+        </div>
+
+        <div class="mt-8 text-center text-[10px] tracking-widest text-red-700 uppercase font-mono font-bold relative z-10">
+            &copy; 2077 Fionzy Modding Lab. Sistem Keamanan Hancur.
+        </div>
+    </div>
+</body>
+</html>
